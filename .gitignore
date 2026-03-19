@@ -1,0 +1,28 @@
+# Binaries
+/lb
+lb-linux-*
+
+# Project docs (local only)
+CLAUDE.md
+BACKLOG.md
+
+# Agent/editor configs
+.agents/
+.claude/
+.codex/
+.cursor/
+.gemini/
+.vscode/
+
+# GitHub (keep workflows and templates, ignore tessl skills)
+.github/skills/
+
+# Tessl
+.tessl/
+.mcp.json
+
+# GoReleaser
+dist/
+
+# Misc
+screenshot*.png

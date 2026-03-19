@@ -1,0 +1,43 @@
+version: 2
+
+before:
+  hooks:
+    - go test ./...
+
+builds:
+  - main: ./cmd/lb/
+    binary: lb
+    env:
+      - CGO_ENABLED=0
+    goos:
+      - linux
+    goarch:
+      - amd64
+      - arm64
+
+archives:
+  - formats:
+      - tar.gz
+    name_template: "{{ .ProjectName }}-{{ .Version }}-{{ .Os }}-{{ .Arch }}"
+
+nfpms:
+  - package_name: lb
+    vendor: Alan Pope
+    homepage: https://github.com/popey/lincubate
+    maintainer: Alan Pope <alan@popey.com>
+    description: Run AI coding agents in sandboxed LXD containers
+    license: MIT
+    formats:
+      - deb
+    bindir: /usr/bin
+
+checksum:
+  name_template: "checksums.txt"
+
+changelog:
+  sort: asc
+  filters:
+    exclude:
+      - "^docs:"
+      - "^chore:"
+      - "^test:"
