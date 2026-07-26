@@ -1,5 +1,16 @@
 # lincubate (lb)
 
+> [!IMPORTANT]
+> **lincubate is no longer actively maintained and this repository is being archived.**
+>
+> For a supported LXD-based environment for development and AI agents, use
+> [Canonical Workshop](https://ubuntu.com/workshop) ([source code](https://github.com/canonical/workshop)).
+>
+> The project's story was covered on the Linux Matters podcast:
+>
+> - [Episode 78, *VNC? No way!*](https://linuxmatters.sh/78/) — Alan introduces lincubate.
+> - [Episode 85, *Clearing the Decks*](https://linuxmatters.sh/85/) — Alan discusses Canonical's introduction of Workshop.
+
 Run AI coding agents in sandboxed LXD containers. Your project directory is bind-mounted in, so the agent sees your files but runs fully isolated from your host.
 
 Use terminal agents like Claude Code, Codex, and Aider from the host — or launch GUI agents like Cursor directly inside the container with X11/Wayland forwarding. Either way, your code stays on your machine and the agent stays in its sandbox.
